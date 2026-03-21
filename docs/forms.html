@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+button{
+    background-color: greenyellow;
+     width: 250px;
+  height: 20px;}
+  fieldset{
+    margin-right: 50%;
+  }
+
+ </style>
+</head>
+<body>
+    <h3>Travel reservation form</h3>
+    <p>*Denotes mand0tory   </p>
+
+    <form >
+        <div class="first">
+            
+        <label for="text_input">Full Name*</label><br>
+        <input type="text " id="text_input" name="text_input"  size="20px" placeholder="FirstnameLastname"><br><br>
+        <label for="emain">Email address*:</label>  <br>      
+        <input type="text" name="emain" id="emain" size="20px " placeholder="EMAIL_ADDRESS"><br><br>
+          <label>Select tour pack*:</label><br>
+        <select name="shipping" id="shipping">
+          <option>Goa</option>
+          <option>Manali</option>
+          <option>Agra</option>
+          <option>Mumbai</option>
+        </select><br><br>
+        <label for="birthday">Arrival Date*:</label><br>
+        <input type="date" id="birthday" name="birthday"><br><br>
+         <label for="number">Number of Persons*:</label><br>
+         <input type="number " id="number" name="number" placeholder="UNKNOWN_TYPE"  size="20px"><br><br>
+
+        <label>What would you want to avail*: </label><br>
+        <input type="radio" id="bording" name="avail" value="bording">Bording <br>
+        <input type="radio" name="avail" id="fooding" value="fooding">Fooding <br>
+        <input type="radio" name="avail" id="sightseeing" value="sightseeing">Sight seeing   <br><br>
+         <label for="coupne">Discout Coupon code:</label><br>
+         <input type="text " id="coupne" name="coupne" placeholder="UNKNOWN_TYPE"><br><br>
+
+          <label>Terms and conditions *: </label><br>
+        <input type="radio" id="terms" name="terms" value="agree">I agree <br>
+        <input type="radio" name="terms" id="terms" value="disagree">I disagree <br>
+
+    <button type="submit">Complete reservations</button>
+
+    </form>
+
+</body>
+</html>
+
